@@ -315,19 +315,19 @@ ingredientes finales:
 
 ## 3. Bocetos del videojuego
 ### 3.1.1 Estación de Órdenes
-![Estación de Órdenes](Imagenes/Estacion Ordenes.png)
+![Estación de Órdenes](Estacion Ordenes.png)
 ### 3.1.2 Estación de Mezcla
-![Estación de Mezcla](Imagenes/Estacion Mezcla.png)
+![Estación de Mezcla](Estacion Mezcla.png)
 ### 3.1.3 Estación de Horneado
-![Estación de Horneado](Imagenes/Estacion Horneado.png)
+![Estación de Horneado](Estacion Horneado.png)
 ### 3.1.4 Estación de Decoración
-![Estación de Decoración](Imagenes/Estacion Decoracion.png)
+![Estación de Decoración](Estacion Decoracion.png)
 ### 3.1.5 Estación de Entrega y Calificación / Resultados
-![Estación de Entregas](Imagenes/Estacion Entregas.png)
+![Estación de Entregas](Estacion Entregas.png)
 ### 3.1.6 Ticket Visual
-![Tickets](Imagenes/Tickets.png)
+![Tickets](Tickets.png)
 ### 3.1.7 Clientes
-![Clientes](Imagenes/Clientes.png)
+![Clientes](Clientes.png)
 
 ### 3.2.1 Identidad visual, maquetas e inspiración de las estaciones
 El apartado visual del videojuego Julpajulparaiso adoptará un estilo gráfico en dos dimensiones caracterizado por
