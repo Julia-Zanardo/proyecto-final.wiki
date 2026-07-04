@@ -315,19 +315,19 @@ ingredientes finales:
 
 ## 3. Bocetos del videojuego
 ### 3.1.1 Estación de Órdenes
-![Estación de Órdenes](Estacion Ordenes.png)
+![Estacion Ordenes](https://github.com/Julia-Zanardo/proyecto-final/blob/main/images/Estacion%20Ordenes.png?raw=true)
 ### 3.1.2 Estación de Mezcla
-![Estación de Mezcla](Estacion Mezcla.png)
+![Estacion Mezcla](https://github.com/Julia-Zanardo/proyecto-final/blob/main/images/Estacion%20Mezcla.png?raw=true)
 ### 3.1.3 Estación de Horneado
-![Estación de Horneado](Estacion Horneado.png)
+![Estacion Horneado](https://github.com/Julia-Zanardo/proyecto-final/blob/main/images/Estacion%20Horneado.png?raw=true)
 ### 3.1.4 Estación de Decoración
-![Estación de Decoración](Estacion Decoracion.png)
+![Estacion Decoracion](https://github.com/Julia-Zanardo/proyecto-final/blob/main/images/Estacion%20Decoracion.png?raw=true)
 ### 3.1.5 Estación de Entrega y Calificación / Resultados
-![Estación de Entregas](Estacion Entregas.png)
+![Estacion Entregas](https://github.com/Julia-Zanardo/proyecto-final/blob/main/images/Estacion%20Entregas.png?raw=true)
 ### 3.1.6 Ticket Visual
-![Tickets](Tickets.png)
+![Tickets](https://github.com/Julia-Zanardo/proyecto-final/blob/main/images/Tickets.png?raw=true)
 ### 3.1.7 Clientes
-![Clientes](Clientes.png)
+![Clientes](https://github.com/Julia-Zanardo/proyecto-final/blob/main/images/Clientes.png?raw=true)
 
 ### 3.2.1 Identidad visual, maquetas e inspiración de las estaciones
 El apartado visual del videojuego Julpajulparaiso adoptará un estilo gráfico en dos dimensiones caracterizado por
